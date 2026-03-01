@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Notebook metadata
+.ipynb_checkpoints/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local artifacts
+*.pkl
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
